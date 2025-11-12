@@ -1,0 +1,209 @@
+[
+  {
+    "category": "sport_and_leisure",
+    "id": "6384b45083dddfb71ee5e370",
+    "correctAnswer": "The Champions League",
+    "incorrectAnswers": [
+      "Roland-Garros",
+      "The ICC World Cup",
+      "The Grand National"
+    ],
+    "question": {
+      "text": "Which of these is a competition in soccer?"
+    },
+    "tags": [
+      "sport"
+    ],
+    "type": "text_choice",
+    "difficulty": "medium",
+    "regions": [],
+    "isNiche": false
+  },
+  {
+    "category": "sport_and_leisure",
+    "id": "6242e82e8c2538f9601d2f9a",
+    "correctAnswer": "The Red Devils",
+    "incorrectAnswers": [
+      "The Canaries",
+      "The Blues",
+      "The Hoops"
+    ],
+    "question": {
+      "text": "What is the nickname of the English football team Manchester United?"
+    },
+    "tags": [
+      "sport"
+    ],
+    "type": "text_choice",
+    "difficulty": "medium",
+    "regions": [],
+    "isNiche": false
+  },
+  {
+    "category": "sport_and_leisure",
+    "id": "622a1c347cc59eab6f94f8b0",
+    "correctAnswer": "Cycling",
+    "incorrectAnswers": [
+      "Skiing",
+      "Snooker",
+      "Tennis"
+    ],
+    "question": {
+      "text": "With which sport is Eddy Merckx associated?"
+    },
+    "tags": [
+      "people",
+      "sport"
+    ],
+    "type": "text_choice",
+    "difficulty": "hard",
+    "regions": [],
+    "isNiche": false
+  },
+  {
+    "category": "sport_and_leisure",
+    "id": "622a1c347cc59eab6f94f86f",
+    "correctAnswer": "Cycling",
+    "incorrectAnswers": [
+      "Badminton",
+      "Track and field",
+      "Volleyball"
+    ],
+    "question": {
+      "text": "With which sport is Chris Hoy associated?"
+    },
+    "tags": [
+      "people",
+      "sport"
+    ],
+    "type": "text_choice",
+    "difficulty": "hard",
+    "regions": [],
+    "isNiche": false
+  },
+  {
+    "category": "sport_and_leisure",
+    "id": "62399f1aaf96521963a0871a",
+    "correctAnswer": "Brazil",
+    "incorrectAnswers": [
+      "France",
+      "Italy",
+      "West Germany"
+    ],
+    "question": {
+      "text": "Which country won the 1958 FIFA World Cup, hosted in Sweden?"
+    },
+    "tags": [
+      "sport"
+    ],
+    "type": "text_choice",
+    "difficulty": "hard",
+    "regions": [],
+    "isNiche": false
+  },
+  {
+    "category": "sport_and_leisure",
+    "id": "64a09b43cf8fd58080cf0002",
+    "correctAnswer": "An assist",
+    "incorrectAnswers": [
+      "A help",
+      "A pair",
+      "A lead"
+    ],
+    "question": {
+      "text": "In basketball, what is recorded on the scoresheet to credit a helpful pass resulting in a score?"
+    },
+    "tags": [
+      "basketball",
+      "sport",
+      "nba"
+    ],
+    "type": "text_choice",
+    "difficulty": "medium",
+    "regions": [],
+    "isNiche": false
+  },
+  {
+    "category": "sport_and_leisure",
+    "id": "6242e83aa22452794eaef20a",
+    "correctAnswer": "The Irons",
+    "incorrectAnswers": [
+      "Cottagers",
+      "The Hatters",
+      "The Reds"
+    ],
+    "question": {
+      "text": "What is the nickname of the English football team West Ham United?"
+    },
+    "tags": [
+      "sport"
+    ],
+    "type": "text_choice",
+    "difficulty": "medium",
+    "regions": [],
+    "isNiche": false
+  },
+  {
+    "category": "sport_and_leisure",
+    "id": "622a1c367cc59eab6f950076",
+    "correctAnswer": "Barcelona",
+    "incorrectAnswers": [
+      "Rome",
+      "London",
+      "Paris"
+    ],
+    "question": {
+      "text": "Where were the 1992 Olympics held?"
+    },
+    "tags": [
+      "olympics",
+      "sport"
+    ],
+    "type": "text_choice",
+    "difficulty": "hard",
+    "regions": [],
+    "isNiche": false
+  },
+  {
+    "category": "sport_and_leisure",
+    "id": "6384b46f83dddfb71ee5e37d",
+    "correctAnswer": "The Hopman Cup",
+    "incorrectAnswers": [
+      "The Indianapolis 500",
+      "The Open Championship",
+      "The Kentucky Derby"
+    ],
+    "question": {
+      "text": "Which of these is a Tennis competition?"
+    },
+    "tags": [
+      "sport"
+    ],
+    "type": "text_choice",
+    "difficulty": "medium",
+    "regions": [],
+    "isNiche": false
+  },
+  {
+    "category": "sport_and_leisure",
+    "id": "62c92076a218dd4dc1ca17da",
+    "correctAnswer": "Love",
+    "incorrectAnswers": [
+      "Egg",
+      "Zilch",
+      "Nil"
+    ],
+    "question": {
+      "text": "What word is used for a score of 0 in a game of tennis?"
+    },
+    "tags": [
+      "sport",
+      "tennis",
+      "words"
+    ],
+    "type": "text_choice",
+    "difficulty": "easy",
+    "regions": [],
+    "isNiche": false
+  }
+]
